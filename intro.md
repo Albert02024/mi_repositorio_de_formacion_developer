@@ -17,3 +17,19 @@ git pull origin main
 
 #### Informacion basica de Git
 Me parece muy interesante su uso
+
+## Practicando con los comandos
+
+### Comandos basicos
+git add
+git init
+git status
+git commit -m "mensaje"
+git log
+git diff
+git checkout
+git branch
+git merge
+git remote add origin <url>
+git push -u origin main
+git pull origin main
